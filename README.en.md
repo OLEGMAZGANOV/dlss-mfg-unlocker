@@ -9,18 +9,18 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases/download/v0.16.12/MFG-Unlocker-v0.16.12-win-x64.zip"><img src="docs/images/download-en.svg" width="328" alt="Download MFG Unlocker v0.16.12 for Windows x64, ZIP, 60 MB"></a>
+  <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases/download/v0.16.13/MFG-Unlocker-v0.16.13-win-x64.zip"><img src="docs/images/download-en.svg" width="328" alt="Download MFG Unlocker v0.16.13 for Windows x64, ZIP, 60 MB"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases/tag/v0.16.12">What's new in v0.16.12</a> &nbsp;·&nbsp;
+  <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases/tag/v0.16.13">What's new in v0.16.13</a> &nbsp;·&nbsp;
   <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases">All releases</a> &nbsp;·&nbsp;
   <a href="README.md">Русский</a>
 </p>
 
 ![MFG Unlocker library with Cyberpunk 2077 selected, activity history, NR file management and FPS controls](docs/images/library-en.png)
 
-<p align="center"><sub>Sample library in MFG Unlocker v0.16.12. The app checks each installation separately.</sub></p>
+<p align="center"><sub>Sample library in MFG Unlocker v0.16.13. The app checks each installation separately.</sub></p>
 
 ## What MFG Unlocker does
 
@@ -67,7 +67,11 @@ You can install neural rendering (NR) independently of the FG profile. Close the
 
 **After a standalone installation**, leave MFG Unlocker running and start the game. Press <kbd>Alt</kbd> + <kbd>C</kbd>, enable **Neural rendering** and click **Apply**. Start with one pass. The default range is 1–3 passes. The **Advanced** tab lets you unlock up to 30. Each extra pass increases processing time. The FG multiplier is a separate setting.
 
-**To remove NR only**, close the game and click **Restore files** in the **DLSS 5** panel. The manager backs up the current `OptiScaler.ini` and removes the files listed in its NR installation record. It stops if a library has changed. For older installations made through an external wizard without an MFG Unlocker installation record, use the original installer's removal tool.
+**To remove NR only**, close the game and click **Restore files** in the **DLSS 5** panel. The manager backs up the current `OptiScaler.ini` and removes the files listed in its NR installation record. It stops if a library has changed.
+
+**If you see “Config found”**, close the old OptiScaler wizard and click **Restore files**. If there is no installation record, the manager checks for a complete OptiScaler NR 0.8.93 installation. Once you confirm, it backs up the verified files, removes them from the game folder and shows the backup location. If interrupted, click the same button to resume.
+
+An `OptiScaler.ini` file alone is insufficient. The manager stops if files are missing, checksums differ or an FG backup conflicts with recovery. If the old wizard overwrote original game files, recover them from an earlier backup or verify the game files in your launcher.
 
 <p align="center">
   <img src="docs/images/nr-en.png" width="46%" alt="Neural rendering settings in the combined Cyberpunk 2077 profile">
