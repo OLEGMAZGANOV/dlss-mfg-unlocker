@@ -9,22 +9,24 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases/download/v0.16.13/MFG-Unlocker-v0.16.13-win-x64.zip"><img src="docs/images/download-en.svg" width="328" alt="Download MFG Unlocker v0.16.13 for Windows x64, ZIP, 60 MB"></a>
+  <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases/download/v1.17/MFG-Unlocker-v1.17-win-x64.zip"><img src="docs/images/download-en.svg" width="328" alt="Download MFG Unlocker v1.17 for Windows x64, ZIP"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases/tag/v0.16.13">What's new in v0.16.13</a> &nbsp;·&nbsp;
+  <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases/tag/v1.17">What's new in v1.17</a> &nbsp;·&nbsp;
   <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases">All releases</a> &nbsp;·&nbsp;
   <a href="README.md">Русский</a>
 </p>
 
-![MFG Unlocker library with Cyberpunk 2077 selected, activity history, NR file management and FPS controls](docs/images/library-en.png)
+![MFG Unlocker sample library with Hogwarts Legacy selected, activity history and controls for MFG, NR and FPS](docs/images/library-en.png)
 
-<p align="center"><sub>Sample library in MFG Unlocker v0.16.13. The app checks each installation separately.</sub></p>
+<p align="center"><sub>Sample library in MFG Unlocker v1.17. Hogwarts Legacy is shown as an example. The app checks each installation separately.</sub></p>
 
 ## What MFG Unlocker does
 
-MFG Unlocker finds games with built-in DLSS-G support, backs up the original files and installs a third-party Frame Generation profile. The profile requests **up to 6×**. The actual multiplier depends on the game, GPU and driver. **Applied** confirms installation. Check the in-game FPS counter to see whether the game is generating frames.
+MFG Unlocker finds games with built-in DLSS-G support, backs up the original files and installs a third-party Multi Frame Generation (MFG) profile. In **v1.17**, you can add neural rendering (NR) to that profile in any compatible single-player game without anti-cheat once the manager verifies the profile and its backup.
+
+The profile requests **up to 6×**. The manager selects 6× automatically only on a verified build of Cyberpunk 2077. In other games, choose an available multiplier in the game settings. The actual multiplier depends on the game, GPU and driver. **MFG installed** confirms file installation. Check the in-game FPS counter to see whether the game is generating frames.
 
 | FG profile | Requirements |
 | --- | --- |
@@ -39,10 +41,10 @@ MFG Unlocker finds games with built-in DLSS-G support, backs up the original fil
 
 1. Extract the ZIP to a separate folder and run `MFG-Unlocker.exe`. The app scans Steam, Epic Games and GOG automatically. Steam discovery also works in offline mode.
 2. Select a game. If it's missing, click **Add game** and choose the game's own executable.
-3. Close the game and its launcher. Click **Apply DLSS** and read the prompt. The manager checks compatibility, downloads the required files and backs up the originals before installation.
+3. Close the game and its launcher. Click **Install MFG** and read the prompt. The manager checks compatibility, downloads the required files and backs up the originals before installation.
 4. Keep MFG Unlocker running. Start the game, enable Frame Generation in the graphics settings and check the counter during gameplay.
 
-**To restore the original files for the FG profile**, close the game, select it in the library and click **Restore**. If the files have changed since installation, the manager stops before overwriting them. The game panel shows the history of these operations.
+**To restore the original files and settings**, close the game and select it in the library. Click **Remove MFG** or **Remove MFG and NR** if you installed both components. To keep MFG, click **Remove NR** in the **DLSS 5** panel. If the installed libraries have changed, the manager stops before overwriting them. The game panel shows the history of these operations.
 
 ## Read the FPS counter
 
@@ -60,16 +62,16 @@ In this example, the game renders **60 FPS** and the display receives **120 FPS 
 
 ## Optional neural rendering
 
-You can install neural rendering (NR) independently of the FG profile. Close the game and its launcher. In the **DLSS 5** panel, click **Connect DLSS 5**, wait for the download and choose **Install NR**. Check the game path and GPU model. Once you confirm, MFG Unlocker verifies the files and installs OptiScaler NR directly from the app. It selects the DLL filename automatically and stops if files conflict.
+You can install NR on its own or add it to an existing MFG profile. Close the game and its launcher. If you haven't downloaded the components yet, click **Connect DLSS 5** in the **DLSS 5** panel and wait for the download. Choose **Install NR**. Check the game path and GPU model. Once you confirm, MFG Unlocker verifies the files and installs OptiScaler NR directly from the app. It selects the DLL filename automatically and stops if files conflict.
 
 > [!WARNING]
 > For RTX 20, 30 and 40 series GPUs, the app offers a modified ShortFuse model. Its NVIDIA signature is invalid. The download requires separate consent. Standalone NR on RTX 50 series GPUs requires the original signed NVIDIA file, version 310.8.0.
 
 **After a standalone installation**, leave MFG Unlocker running and start the game. Press <kbd>Alt</kbd> + <kbd>C</kbd>, enable **Neural rendering** and click **Apply**. Start with one pass. The default range is 1–3 passes. The **Advanced** tab lets you unlock up to 30. Each extra pass increases processing time. The FG multiplier is a separate setting.
 
-**To remove NR only**, close the game and click **Restore files** in the **DLSS 5** panel. The manager backs up the current `OptiScaler.ini` and removes the files listed in its NR installation record. It stops if a library has changed.
+**To remove NR only**, close the game and click **Remove NR** in the **DLSS 5** panel. The manager backs up the current `OptiScaler.ini` and removes the files listed in its NR installation record. It stops if a library has changed.
 
-**If you see “Config found”**, close the old OptiScaler wizard and click **Restore files**. If there is no installation record, the manager checks for a complete OptiScaler NR 0.8.93 installation. Once you confirm, it backs up the verified files, removes them from the game folder and shows the backup location. If interrupted, click the same button to resume.
+**If you see “Config found”**, close the old OptiScaler wizard and click **Remove NR**. If there is no installation record, the manager checks for a complete OptiScaler NR 0.8.93 installation. Once you confirm, it backs up the verified files, removes them from the game folder and shows the backup location. If interrupted, click the same button to resume.
 
 An `OptiScaler.ini` file alone is insufficient. The manager stops if files are missing, checksums differ or an FG backup conflicts with recovery. If the old wizard overwrote original game files, recover them from an earlier backup or verify the game files in your launcher.
 
@@ -80,13 +82,18 @@ An `OptiScaler.ini` file alone is insufficient. The manager stops if files are m
 </p>
 
 <details>
-<summary><strong>Cyberpunk 2077 · combined 6× and NR profile</strong></summary>
+<summary><strong>How to add NR to an existing MFG profile</strong></summary>
 
-This mode is experimental. First install the 6× profile through MFG Unlocker. Select **borderless windowed mode** in the game, leave 6× enabled and exit. Click **Install NR**. The manager checks the profile and its backup. NR starts with one pass before upscaling. In the <kbd>Alt</kbd> + <kbd>C</kbd> menu, **Show 4–30** expands the picker.
+This combination is experimental. Check both features in the game after installation.
+
+1. If your game profile shows **MFG installed**, leave it in place. If you have only NR installed, click **Remove NR** first, then **Install MFG**.
+2. Select **borderless windowed mode** in the game. On the verified Cyberpunk 2077 build, leave 6× enabled. Close the game and its launcher.
+3. Click **Install NR** in the **DLSS 5** panel. The manager verifies the MFG installation record, all seven profile files and the backup, then checks for conflicts. Review the game path and GPU before confirming.
+4. Once you see **NR installed**, keep the manager running and launch the game. Press <kbd>Alt</kbd> + <kbd>C</kbd> to open the menu. NR starts with one pass before upscaling. Click **Show 4–30** to expand the pass picker. Click **Apply** to save changes.
 
 Opening the menu hides the FPS counter and may pause Frame Generation. Exclusive fullscreen mode can hide the menu and counter. Switching windows or display modes during gameplay has caused freezes.
 
-To keep 6×, close the game and click **Restore files** in the **DLSS 5** panel. **Restore** in the game profile removes both components. See `DLSS5-MENU.md` in the ZIP for more details in Russian.
+See `DLSS5-MENU.md` in the ZIP for more details in Russian.
 
 </details>
 
