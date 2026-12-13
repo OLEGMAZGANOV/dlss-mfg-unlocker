@@ -9,11 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases/download/v1.17.4/MFG-Unlocker-v1.17.4-win-x64.zip"><img src="docs/images/download-en.svg" width="328" alt="Download MFG Unlocker v1.17.4 for Windows x64, ZIP"></a>
+  <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases/download/v1.17.5/MFG-Unlocker-v1.17.5-win-x64.zip"><img src="docs/images/download-en.svg" width="328" alt="Download MFG Unlocker v1.17.5 for Windows x64, ZIP"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases/tag/v1.17.4">What's new in v1.17.4</a> &nbsp;·&nbsp;
+  <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases/tag/v1.17.5">What's new in v1.17.5</a> &nbsp;·&nbsp;
   <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases">All releases</a> &nbsp;·&nbsp;
   <a href="README.md">Русский</a>
 </p>
@@ -28,14 +28,16 @@
 
 **Starting with v1.17.1**, the app automatically checks for updates at launch and every six hours while running.
 
-**In v1.17.4**, checks run in the background without opening a window or downloading the ZIP. A green dot on the arrow button at the bottom right is the only notification. Hover over the button to see the available version.
+**In v1.17.5**, checks run in the background without opening a window or downloading the ZIP. A green dot on the arrow button at the bottom right is the only notification. Hover over the button to see the available version.
 
 ![Green dot at the bottom right of the update button](docs/images/update-dot.png)
 
 - **Without a dot**, clicking the button checks for updates manually. If one is available, the dot appears. The dialog opens only when you click again.
 - **With a dot**, clicking the button opens the dialog. Download and installation start only when you select **Download and update**. If you decline, the dot stays visible.
 
-The app checks the archive's SHA-256 against GitHub's digest, saves the previous EXE alongside it as a `.bak` file and restarts. The application folder must be writable.
+The app verifies the archive’s SHA-256 against GitHub’s digest, replaces the EXE and restarts. The application folder must be writable.
+
+**Starting with v1.17.5**, the updater no longer saves the previous EXE as a `.bak` file. Existing backups and game backups stay intact. If you update from v1.17.4 or earlier, the old updater may still create a `.bak` file. To avoid it, close the app and extract the ZIP, replacing the EXE.
 
 ## What MFG Unlocker does
 
