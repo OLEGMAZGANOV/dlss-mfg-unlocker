@@ -9,22 +9,28 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases/download/v1.17/MFG-Unlocker-v1.17-win-x64.zip"><img src="docs/images/download-en.svg" width="328" alt="Download MFG Unlocker v1.17 for Windows x64, ZIP"></a>
+  <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases/download/v1.17.1/MFG-Unlocker-v1.17.1-win-x64.zip"><img src="docs/images/download-en.svg" width="328" alt="Download MFG Unlocker v1.17.1 for Windows x64, ZIP"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases/tag/v1.17">What's new in v1.17</a> &nbsp;·&nbsp;
+  <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases/tag/v1.17.1">What's new in v1.17.1</a> &nbsp;·&nbsp;
   <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases">All releases</a> &nbsp;·&nbsp;
   <a href="README.md">Русский</a>
 </p>
 
 ![MFG Unlocker sample library with Hogwarts Legacy selected, activity history and controls for MFG, NR and FPS](docs/images/library-en.png)
 
-<p align="center"><sub>Sample library in MFG Unlocker v1.17. Hogwarts Legacy is shown as an example. The app checks each installation separately.</sub></p>
+<p align="center"><sub>Sample library in MFG Unlocker v1.17.1. The app checks each installation separately.</sub></p>
+
+## Updating MFG Unlocker
+
+**If you're using v1.17 or earlier**, close the manager and extract the new ZIP into the application folder, replacing the EXE. You only need to do this once. Keep your game profiles installed.
+
+Starting with v1.17.1, the app checks for updates at launch and every six hours while running. Click the arrow at the bottom right to check manually. If you're up to date, you'll see “No updates available.” When a new release is available, choose **Download and update**. The app checks the archive's SHA-256 against GitHub's digest, saves the previous EXE alongside it as a `.bak` file and restarts. The application folder must be writable.
 
 ## What MFG Unlocker does
 
-MFG Unlocker finds games with built-in DLSS-G support, backs up the original files and installs a third-party Multi Frame Generation (MFG) profile. In **v1.17**, you can add neural rendering (NR) to that profile in any compatible single-player game without anti-cheat once the manager verifies the profile and its backup.
+MFG Unlocker finds games with built-in DLSS-G support, backs up the original files and installs a third-party Multi Frame Generation (MFG) profile. You can add neural rendering (NR) to that profile in any compatible single-player game without anti-cheat once the manager verifies the profile and its backup.
 
 The profile requests **up to 6×**. The manager selects 6× automatically only on a verified build of Cyberpunk 2077. In other games, choose an available multiplier in the game settings. The actual multiplier depends on the game, GPU and driver. **MFG installed** confirms file installation. Check the in-game FPS counter to see whether the game is generating frames.
 
