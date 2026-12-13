@@ -9,18 +9,18 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases/download/v1.17.1/MFG-Unlocker-v1.17.1-win-x64.zip"><img src="docs/images/download-en.svg" width="328" alt="Download MFG Unlocker v1.17.1 for Windows x64, ZIP"></a>
+  <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases/download/v1.17.2/MFG-Unlocker-v1.17.2-win-x64.zip"><img src="docs/images/download-en.svg" width="328" alt="Download MFG Unlocker v1.17.2 for Windows x64, ZIP"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases/tag/v1.17.1">What's new in v1.17.1</a> &nbsp;·&nbsp;
+  <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases/tag/v1.17.2">What's new in v1.17.2</a> &nbsp;·&nbsp;
   <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases">All releases</a> &nbsp;·&nbsp;
   <a href="README.md">Русский</a>
 </p>
 
 ![MFG Unlocker sample library with Hogwarts Legacy selected, activity history and controls for MFG, NR and FPS](docs/images/library-en.png)
 
-<p align="center"><sub>Sample library in MFG Unlocker v1.17.1. The app checks each installation separately.</sub></p>
+<p align="center"><sub>Sample MFG Unlocker library. The app checks each installation separately.</sub></p>
 
 ## Updating MFG Unlocker
 
@@ -73,7 +73,13 @@ You can install NR on its own or add it to an existing MFG profile. Close the ga
 > [!WARNING]
 > For RTX 20, 30 and 40 series GPUs, the app offers a modified ShortFuse model. Its NVIDIA signature is invalid. The download requires separate consent. Standalone NR on RTX 50 series GPUs requires the original signed NVIDIA file, version 310.8.0.
 
-**After a standalone installation**, leave MFG Unlocker running and start the game. Press <kbd>Alt</kbd> + <kbd>C</kbd>, enable **Neural rendering** and click **Apply**. Start with one pass. The default range is 1–3 passes. The **Advanced** tab lets you unlock up to 30. Each extra pass increases processing time. The FG multiplier is a separate setting.
+**New NR installations in v1.17.2** default to **Final frame** with one pass, both for standalone NR and for NR installed alongside MFG. This mode processes the final image, so it may affect text and other elements of the game's HUD.
+
+**If NR is already installed**, updating the manager preserves the existing mode. Close the game, select it in the library and choose **NR mode** → **Final frame** → **Apply** in the **DLSS 5** panel. You can also choose **Before upscaling** or **After upscaling**. The change takes effect the next time you launch the game.
+
+Final frame does not require a specific DLSS Super Resolution preset. The game must provide depth data and motion vectors. Compatibility depends on the game, graphics mode, GPU and driver.
+
+**In-game settings.** Keep MFG Unlocker running, start the game and press <kbd>Alt</kbd> + <kbd>C</kbd>. Check that **Neural rendering** is enabled. The default range is 1–3 passes. The **Advanced** tab lets you unlock up to 30. Click **Apply** to save changes. Each extra pass increases processing time. The FG multiplier is a separate setting.
 
 **To remove NR only**, close the game and click **Remove NR** in the **DLSS 5** panel. The manager backs up the current `OptiScaler.ini` and removes the files listed in its NR installation record. It stops if a library has changed.
 
@@ -95,7 +101,7 @@ This combination is experimental. Check both features in the game after installa
 1. If your game profile shows **MFG installed**, leave it in place. If you have only NR installed, click **Remove NR** first, then **Install MFG**.
 2. Select **borderless windowed mode** in the game. On the verified Cyberpunk 2077 build, leave 6× enabled. Close the game and its launcher.
 3. Click **Install NR** in the **DLSS 5** panel. The manager verifies the MFG installation record, all seven profile files and the backup, then checks for conflicts. Review the game path and GPU before confirming.
-4. Once you see **NR installed**, keep the manager running and launch the game. Press <kbd>Alt</kbd> + <kbd>C</kbd> to open the menu. NR starts with one pass before upscaling. Click **Show 4–30** to expand the pass picker. Click **Apply** to save changes.
+4. Once you see **NR installed**, keep the manager running and launch the game. Press <kbd>Alt</kbd> + <kbd>C</kbd> to open the menu. Click **Show 4–30** to expand the pass picker. Click **Apply** to save changes.
 
 Opening the menu hides the FPS counter and may pause Frame Generation. Exclusive fullscreen mode can hide the menu and counter. Switching windows or display modes during gameplay has caused freezes.
 
