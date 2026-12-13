@@ -9,11 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases/download/v1.17.2/MFG-Unlocker-v1.17.2-win-x64.zip"><img src="docs/images/download-en.svg" width="328" alt="Download MFG Unlocker v1.17.2 for Windows x64, ZIP"></a>
+  <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases/download/v1.17.3/MFG-Unlocker-v1.17.3-win-x64.zip"><img src="docs/images/download-en.svg" width="328" alt="Download MFG Unlocker v1.17.3 for Windows x64, ZIP"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases/tag/v1.17.2">What's new in v1.17.2</a> &nbsp;·&nbsp;
+  <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases/tag/v1.17.3">What's new in v1.17.3</a> &nbsp;·&nbsp;
   <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases">All releases</a> &nbsp;·&nbsp;
   <a href="README.md">Русский</a>
 </p>
@@ -68,14 +68,26 @@ In this example, the game renders **60 FPS** and the display receives **120 FPS 
 
 ## Optional neural rendering
 
-You can install NR on its own or add it to an existing MFG profile. Close the game and its launcher. If you haven't downloaded the components yet, click **Connect DLSS 5** in the **DLSS 5** panel and wait for the download. Choose **Install NR**. Check the game path and GPU model. Once you confirm, MFG Unlocker verifies the files and installs OptiScaler NR directly from the app. It selects the DLL filename automatically and stops if files conflict.
+**In v1.17.3, you can choose the NR mode before downloading components.** Select a game in the library, open **DLSS 5** → **NR mode**, choose a mode and click **Save**. The manager remembers your choice separately for each game. Game files stay untouched until you install NR.
+
+If you haven't chosen a mode for this game, the manager starts with one pass and uses the following defaults.
+
+| NR installation | Default mode |
+| --- | --- |
+| Added to an existing MFG profile | **After upscaling** processes the upscaled image before the game presents the final frame. |
+| Standalone | **Final frame** processes the final image and may affect text and other elements of the game's HUD. |
+
+For either installation, you can also choose **Before upscaling** to process the original image.
+
+**To install NR**, close the game and its launcher. If you haven't downloaded the components yet, click **Connect DLSS 5** in the **DLSS 5** panel and wait for the download. Choose **Install NR**. Check the game path, GPU model and NR mode. Once you confirm, MFG Unlocker verifies the files and installs OptiScaler NR directly from the app. It selects the DLL filename automatically and stops if files conflict.
 
 > [!WARNING]
 > For RTX 20, 30 and 40 series GPUs, the app offers a modified ShortFuse model. Its NVIDIA signature is invalid. The download requires separate consent. Standalone NR on RTX 50 series GPUs requires the original signed NVIDIA file, version 310.8.0.
 
-**New NR installations in v1.17.2** default to **Final frame** with one pass, both for standalone NR and for NR installed alongside MFG. This mode processes the final image, so it may affect text and other elements of the game's HUD.
+**If NR is already installed**, updating the manager preserves the existing mode. To change it, close the game, select it in the library, open **DLSS 5** → **NR mode**, choose a mode and click **Apply**. The change takes effect the next time you launch the game.
 
-**If NR is already installed**, updating the manager preserves the existing mode. Close the game, select it in the library and choose **NR mode** → **Final frame** → **Apply** in the **DLSS 5** panel. You can also choose **Before upscaling** or **After upscaling**. The change takes effect the next time you launch the game.
+> [!TIP]
+> **If the NR effect flickers with Frame Generation enabled**, close the game, choose **DLSS 5** → **NR mode** → **After upscaling** → **Apply** and relaunch the game. A user reported that this helped in Hogwarts Legacy on an RTX 3080 Ti. Results may vary in other games.
 
 Final frame does not require a specific DLSS Super Resolution preset. The game must provide depth data and motion vectors. Compatibility depends on the game, graphics mode, GPU and driver.
 
