@@ -4,16 +4,16 @@
 </h1>
 
 <p align="center">
-  <strong>NVIDIA DLSS Frame Generation profile manager for single-player games</strong><br>
-  Game library · Backups · FPS and frame latency · Neural rendering
+  <strong>NVIDIA DLSS Frame Generation and neural rendering for single-player games</strong><br>
+  Find compatible games · Install and remove profiles · Monitor FPS and frame latency in-game
 </p>
 
 <p align="center">
-  <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases/download/v1.17.3/MFG-Unlocker-v1.17.3-win-x64.zip"><img src="docs/images/download-en.svg" width="328" alt="Download MFG Unlocker v1.17.3 for Windows x64, ZIP"></a>
+  <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases/download/v1.17.4/MFG-Unlocker-v1.17.4-win-x64.zip"><img src="docs/images/download-en.svg" width="328" alt="Download MFG Unlocker v1.17.4 for Windows x64, ZIP"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases/tag/v1.17.3">What's new in v1.17.3</a> &nbsp;·&nbsp;
+  <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases/tag/v1.17.4">What's new in v1.17.4</a> &nbsp;·&nbsp;
   <a href="https://github.com/OLEGMAZGANOV/dlss-mfg-unlocker/releases">All releases</a> &nbsp;·&nbsp;
   <a href="README.md">Русский</a>
 </p>
@@ -24,9 +24,18 @@
 
 ## Updating MFG Unlocker
 
-**If you're using v1.17 or earlier**, close the manager and extract the new ZIP into the application folder, replacing the EXE. You only need to do this once. Keep your game profiles installed.
+**If you're using v1.17 or earlier**, download the ZIP above, close the manager and extract the archive into the application folder, replacing the EXE. You only need to do this once. Keep your game profiles installed.
 
-Starting with v1.17.1, the app checks for updates at launch and every six hours while running. Click the arrow at the bottom right to check manually. If you're up to date, you'll see “No updates available.” When a new release is available, choose **Download and update**. The app checks the archive's SHA-256 against GitHub's digest, saves the previous EXE alongside it as a `.bak` file and restarts. The application folder must be writable.
+**Starting with v1.17.1**, the app automatically checks for updates at launch and every six hours while running.
+
+**In v1.17.4**, checks run in the background without opening a window or downloading the ZIP. A green dot on the arrow button at the bottom right is the only notification. Hover over the button to see the available version.
+
+![Green dot at the bottom right of the update button](docs/images/update-dot.png)
+
+- **Without a dot**, clicking the button checks for updates manually. If one is available, the dot appears. The dialog opens only when you click again.
+- **With a dot**, clicking the button opens the dialog. Download and installation start only when you select **Download and update**. If you decline, the dot stays visible.
+
+The app checks the archive's SHA-256 against GitHub's digest, saves the previous EXE alongside it as a `.bak` file and restarts. The application folder must be writable.
 
 ## What MFG Unlocker does
 
@@ -68,7 +77,7 @@ In this example, the game renders **60 FPS** and the display receives **120 FPS 
 
 ## Optional neural rendering
 
-**In v1.17.3, you can choose the NR mode before downloading components.** Select a game in the library, open **DLSS 5** → **NR mode**, choose a mode and click **Save**. The manager remembers your choice separately for each game. Game files stay untouched until you install NR.
+**Starting with v1.17.3, you can choose the NR mode before downloading components.** Select a game in the library, open **DLSS 5** → **NR mode**, choose a mode and click **Save**. The manager remembers your choice separately for each game. Game files stay untouched until you install NR.
 
 If you haven't chosen a mode for this game, the manager starts with one pass and uses the following defaults.
 
